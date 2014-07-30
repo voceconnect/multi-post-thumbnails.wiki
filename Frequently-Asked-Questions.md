@@ -1,7 +1,7 @@
-I'm trying to upgrade to a new versions of WordPress and get an error about `MultiPostThumbnails`
+I'm trying to upgrade to a new versions of WordPress and get an error about MultiPostThumbnails
 ----
 
-This is caused by using the example in previous readmes that didn't do a check for the `MultiPostThumbnails` class existing first. This has been corrected in the Installation section.
+This is caused by using the example in old readmes that didn't do a check for the `MultiPostThumbnails` class existing first. This has been corrected in the Installation section.
 
 How do I register the same thumbnail for multiple post types?
 ----
