@@ -24,3 +24,8 @@ This filter is used to override the thumbnail html (provided by WordPress'
 `MultiPostThumbnails::get_the_post_thumbnail()` is called for the given
 `[post type]` and `[thumbnail id]`, where `[thumbnail id]` is the argument used 
 when registering the thumbnail. 
+
+### `[post type]_[thumbnail id]_admin_post_thumbnail_html`
+
+This filter is similar to core's `admin_post_thumbnail_html` and can be used to override the HTML in the admin metabox for for the given `[post type]` and `[thumbnail id]`, where `[thumbnail id]` is the argument used 
+when registering the thumbnail.
