@@ -21,7 +21,8 @@ in the admin metabox.
 if (class_exists('MultiPostThumbnails')) {
     new MultiPostThumbnails(
         array(
-            'label' => 'Secondary Image',
+            // Replace [YOUR THEME TEXT DOMAIN] below with the text domain of your theme (found in the theme's `style.css`).
+            'label' => __( 'Secondary Image', '[YOUR THEME TEXT DOMAIN]'),
             'id' => 'secondary-image',
             'post_type' => 'post'
         )
